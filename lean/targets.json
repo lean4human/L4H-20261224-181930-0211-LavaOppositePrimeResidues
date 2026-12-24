@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-181930-0211-LavaOppositePrimeResidues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8b2107f46cf772560bd632f87bbc922a0d2470abe861784da4cbd60ed30ad050",
+      "source": {
+        "revision": "a9488a1a1ae6371901386d635b05a73888e1de70",
+        "path": "README.md",
+        "sha256": "6f66437ce29c1611ada421c07f3873c034b7a25486749b8df0dd8c00b31446bf",
+        "authors": [
+          "Paolo P. Lava"
+        ],
+        "locator": "OEIS A401688, revision fifteen, lines six and seven, both comments on alternating residue classes and Conjecture 92",
+        "prior_credit": "Paolo P. Lava explicitly asks for every length in the second comment of OEIS A401688. Carlos Rivera’s Conjecture 92 page attributes a related 2022 formulation to “Paola Lava” and gives examples at several lengths. We use the spelling and explicit quantifiers of the signed OEIS entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "Fix integers $m\\ge1$ and $k\\ge2$. In any block $p_0,\\ldots,p_{k-1}$ of consecutive primes, the condition $$m\\mid p_j+p_{j+1}\\quad(0\\le j<k-1)$$ is equivalent to $$p_j\\equiv(-1)^j p_0\\pmod m\\quad(0\\le j<k).$$\n\nDoes at least one such block exist for every choice of $m$ and $k$? The first residue can depend on both parameters.",
+          "title": "Can consecutive primes alternate between opposite residues for any prescribed length?",
+          "value": "The conjecture requires a block for each modulus and length. Both its location and its initial residue are free."
+        },
+        "zh": {
+          "statement": "给定整数 $m\\ge1$ 和 $k\\ge2$。对任意一段连续素数 $p_0,\\ldots,p_{k-1}$，条件 $$m\\mid p_j+p_{j+1}\\quad(0\\le j<k-1)$$ 等价于 $$p_j\\equiv(-1)^j p_0\\pmod m\\quad(0\\le j<k).$$\n\n是否对每一组 $m$ 和 $k$ 都存在至少一段满足条件的连续素数？首项的余数可以依赖于这两个参数。",
+          "title": "连续素数能以任意指定长度在互为相反数的两个剩余类间交替出现吗？",
+          "value": "对每个模数和长度都要找到一段，起点及首项余数可以自由选择。"
+        }
+      }
+    }
+  }
 }
