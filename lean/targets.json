@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8b2107f46cf772560bd632f87bbc922a0d2470abe861784da4cbd60ed30ad050",
-      "source": {
-        "revision": "a9488a1a1ae6371901386d635b05a73888e1de70",
-        "path": "README.md",
-        "sha256": "6f66437ce29c1611ada421c07f3873c034b7a25486749b8df0dd8c00b31446bf",
-        "authors": [
-          "Paolo P. Lava"
-        ],
-        "locator": "OEIS A401688, revision fifteen, lines six and seven, both comments on alternating residue classes and Conjecture 92",
-        "prior_credit": "Paolo P. Lava explicitly asks for every length in the second comment of OEIS A401688. Carlos Rivera’s Conjecture 92 page attributes a related 2022 formulation to “Paola Lava” and gives examples at several lengths. We use the spelling and explicit quantifiers of the signed OEIS entry."
-      },
       "reading": {
         "en": {
           "statement": "Fix integers $m\\ge1$ and $k\\ge2$. In any block $p_0,\\ldots,p_{k-1}$ of consecutive primes, the condition $$m\\mid p_j+p_{j+1}\\quad(0\\le j<k-1)$$ is equivalent to $$p_j\\equiv(-1)^j p_0\\pmod m\\quad(0\\le j<k).$$\n\nDoes at least one such block exist for every choice of $m$ and $k$? The first residue can depend on both parameters.",
@@ -35,7 +23,43 @@
           "title": "连续素数能以任意指定长度在互为相反数的两个剩余类间交替出现吗？",
           "value": "对每个模数和长度都要找到一段，起点及首项余数可以自由选择。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The pattern starts at position zero and covers all k primes. There are exactly k minus one adjacent sums. Residue classes may coincide, including for moduli one and two.",
+        "correspondence": {
+          "conclusion": "The two conditions agree at each index and a block satisfying them exists.",
+          "correspondence": "At even offsets the remainders agree. At odd offsets the sum with the first prime is divisible by the modulus. The separate existence assertion uses divisibility of adjacent sums. The pattern starts at position zero and covers all k primes. There are exactly k minus one adjacent sums. Residue classes may coincide, including for moduli one and two.",
+          "definitions": "Primes are positive and consecutive in increasing order. The two opposite classes are allowed to coincide. There is no sum joining the last prime back to the first.",
+          "hypotheses": "Any positive modulus and any length at least two. For the equivalence the starting index is arbitrary.",
+          "reviewer": "site-review-iYAfCjlQimdrkqIiS-6IK3J7mRD6a6TIrWhWy1Uj8jc",
+          "scope": "The pattern starts at position zero and covers all k primes. There are exactly k minus one adjacent sums. Residue classes may coincide, including for moduli one and two.",
+          "source_statement": "Fix integers $m\\ge1$ and $k\\ge2$. In any block $p_0,\\ldots,p_{k-1}$ of consecutive primes, the condition $$m\\mid p_j+p_{j+1}\\quad(0\\le j<k-1)$$ is equivalent to $$p_j\\equiv(-1)^j p_0\\pmod m\\quad(0\\le j<k).$$\n\nDoes at least one such block exist for every choice of $m$ and $k$? The first residue can depend on both parameters."
+        },
+        "dependencies": "Natural numbers, primality, prime indices, integer divisibility, natural remainders and finite lists.",
+        "domains": "Primes are positive and consecutive in increasing order. The two opposite classes are allowed to coincide. There is no sum joining the last prime back to the first.",
+        "evidence": {
+          "audit_sha256": "385bc63c44f0b9f3017f86f883d6b15372c5bc2daaec9f7d1d59953d59ccfbf1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ea005ad0c457fc9d102c19363b4c4d931b50bcc6248a3f619b961ea647301d13"
+        },
+        "nonvacuity": "The first two primes give a block for modulus five and length two. For modulus two a block can start at three.",
+        "preparer": "site-publication-a9488a1a1ae6371901386d635b05a73888e1de70",
+        "reviewer": "site-review-iYAfCjlQimdrkqIiS-6IK3J7mRD6a6TIrWhWy1Uj8jc",
+        "source_sha256": "6f66437ce29c1611ada421c07f3873c034b7a25486749b8df0dd8c00b31446bf",
+        "target_digest": "8b2107f46cf772560bd632f87bbc922a0d2470abe861784da4cbd60ed30ad050"
+      },
+      "source": {
+        "authors": [
+          "Paolo P. Lava"
+        ],
+        "locator": "OEIS A401688, revision fifteen, lines six and seven, both comments on alternating residue classes and Conjecture 92",
+        "path": "README.md",
+        "prior_credit": "Paolo P. Lava explicitly asks for every length in the second comment of OEIS A401688. Carlos Rivera’s Conjecture 92 page attributes a related 2022 formulation to “Paola Lava” and gives examples at several lengths. We use the spelling and explicit quantifiers of the signed OEIS entry.",
+        "revision": "a9488a1a1ae6371901386d635b05a73888e1de70",
+        "sha256": "6f66437ce29c1611ada421c07f3873c034b7a25486749b8df0dd8c00b31446bf"
+      },
+      "state": "ready",
+      "target_digest": "8b2107f46cf772560bd632f87bbc922a0d2470abe861784da4cbd60ed30ad050"
     }
   }
 }
